@@ -25,6 +25,7 @@ Before building one, check whether Raycast already does it. Quicklinks, Window M
 ## Developer utilities
 
 - [ ] **Kill port:** `lsof -ti :"$1" | xargs kill` for stuck dev servers.
+- [ ] **Force quit app:** `pkill -9 -ix "$1"` for a hung app, with `@raycast.needsConfirmation true` because unsaved work is lost. A script can't add a force quit option to Raycast's own quit command, so this would be a separate command. Check first whether Raycast or the Store's Kill Process extension is enough.
 - [ ] **Clipboard transforms:** prettify JSON, URL-encode/decode, Base64 encode/decode, strip formatting.
 - [ ] **Generators:** UUID, random password, or Unix timestamp, copied to the clipboard and shown with `compact` mode.
 - [ ] **Show local and public IP:** `ipconfig getifaddr en0` + `curl -s https://ifconfig.me`.
